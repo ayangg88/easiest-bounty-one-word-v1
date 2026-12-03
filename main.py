@@ -1,4 +1,8 @@
-"""Write one carefully chosen word as the bounty entry."""
+"""Write one carefully chosen word as the bounty entry.
+
+Validate before creating the output directory, then write UTF-8 bytes without
+a trailing newline so the entry contains exactly the chosen letters.
+"""
 
 from pathlib import Path
 

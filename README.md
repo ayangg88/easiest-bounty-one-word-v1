@@ -7,6 +7,8 @@ Apricity is the warmth of the winter sun: rare, beautiful, strange, and felt in 
 
 > Apricity
 
+Its soft opening and crisp ending give the word a complete shape when it stands alone.
+
 ## How to run
 
 ```sh
